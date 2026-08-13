@@ -107,27 +107,6 @@
 
 <br/>
 
-<div align="center">
-
-## GitHub Stats 
-
-<br/>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=t9sy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=514af0&icon_color=514af0&text_color=514af0&count_private=true" alt="GitHub Stats" style="border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.3);"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=t9sy&theme=tokyonight&hide_border=true&background=0D1117&ring=514af0&fire=514af0&currStreakLabel=514af0" alt="GitHub Streak" style="border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.3);"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=t9sy&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=514af0&line=514af0&point=514af0&area=true" alt="Activity Graph" style="border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.3);"/>
-</p>
-
-</div>
-
-<br/>
-
-<div align="center">
-
 ## Connect 
 
 [![Website](https://img.shields.io/badge/Website-t9sy.de%2Fcontact-514af0?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=black)](https://t9sy.de/contact)
