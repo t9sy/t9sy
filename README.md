@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/pfp.png" alt="Profile Avatar" width="150" style="border-radius: 50%; box-shadow: 0px 0px 20px rgba(169, 112, 255, 0.4); margin-bottom: 15px;" />
+<img src="img/profile pic.png" alt="Profile Avatar" width="150" style="border-radius: 50%; box-shadow: 0px 0px 20px rgba(169, 112, 255, 0.4); margin-bottom: 15px;" />
 
 <h1>Hi, I'm t9sy</h1>
 
