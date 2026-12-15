@@ -109,7 +109,6 @@
 
 ## Connect 
 
-[![Website](https://img.shields.io/badge/Website-t9sy.de%2Fcontact-514af0?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=black)](https://t9sy.de/contact)
 [![Serika Profile](https://img.shields.io/badge/Serika.dev-Profile-514af0?style=for-the-badge&logo=react&logoColor=white&labelColor=black)](https://serika.dev/profile/6895e3e77c3f72d30ad44963)
 
 </div>
