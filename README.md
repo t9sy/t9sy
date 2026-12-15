@@ -12,10 +12,10 @@
 
 ## About Me 
 
-<p>Full Stack Developer @ <b><a href="https://serika.dev/profile/6895e3e77c3f72d30ad44963">Serika.dev</a></b></p>
-<p>Currently working on <b><a href="https://serika.app">serika.app</a></b> & <b>serika.chat</b> for <a href="serika.dev">Seika.dev</a></p>
+<p>Lead Development Manager @ <b><a href="https://serika.dev/profile/6895e3e77c3f72d30ad44963">Serika.moe</a></b></p>
+<p>Currently working on <b><a href="https://serika.moe">serika.moe</a></b> & <b><a href="https://serika.chat">serika.chat</b> for <a href="serika.pro">Seika.pro</a></p>
 <p>Learning & Working on: <b>AI Technologies</b>, <b>Web Design</b>, and <b>Privacy-first Applications</b></p>
-<p>Making aesthetic, interactive interfaces.</p>
+<p>Making aesthetic, interactive web applications</p>
 </div>
 
 <br/>
